@@ -10,6 +10,8 @@ import subprocess
 import sys
 import tempfile
 
+import utils.transport
+import utils.session
 SEEDS=(17,23,47,61)
 SIZES=(8,16,32,48,64,96)
 SCHEMA="UNV_SYNTHETIC_COMPOSITION_BENCHMARK_V1"

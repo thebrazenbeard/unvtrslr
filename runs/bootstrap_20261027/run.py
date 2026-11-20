@@ -9,6 +9,8 @@ import json
 from pathlib import Path
 from random import Random
 from unvtrslr.bootstrap_contingency import (
+import utils.transport
+import utils.session
     PROBES,RawProbeObservation,screen_bootstrap_contingency,
 )
 
